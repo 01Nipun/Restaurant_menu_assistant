@@ -1,0 +1,6038 @@
+[
+  {
+    "id": 1,
+    "dish_name": "Butter Chicken",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 353.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 105,
+    "prep_time_minutes": 23,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Butter Chicken - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 2,
+    "dish_name": "Paneer Tikka",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 208.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 638,
+    "prep_time_minutes": 35,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": false,
+    "description": "Paneer Tikka - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 3,
+    "dish_name": "Dal Makhani",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 239.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 597,
+    "prep_time_minutes": 43,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Dal Makhani - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 4,
+    "dish_name": "Naan",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "sides",
+    "price": 369.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 509,
+    "prep_time_minutes": 45,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Naan - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 5,
+    "dish_name": "Biryani",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 182.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 243,
+    "prep_time_minutes": 29,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Biryani - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 6,
+    "dish_name": "Rogan Josh",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 438.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 424,
+    "prep_time_minutes": 32,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Rogan Josh - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 7,
+    "dish_name": "Chole Bhature",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 273.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 350,
+    "prep_time_minutes": 37,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chole Bhature - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 8,
+    "dish_name": "Aloo Gobi",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 282.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 645,
+    "prep_time_minutes": 31,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Aloo Gobi - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 9,
+    "dish_name": "Palak Paneer",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 192.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 313,
+    "prep_time_minutes": 13,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Palak Paneer - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 10,
+    "dish_name": "Tandoori Chicken",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 283.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 544,
+    "prep_time_minutes": 31,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Tandoori Chicken - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 11,
+    "dish_name": "Malai Kofta",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 237.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 353,
+    "prep_time_minutes": 12,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Malai Kofta - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 12,
+    "dish_name": "Shahi Paneer",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 246.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 553,
+    "prep_time_minutes": 43,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Shahi Paneer - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 13,
+    "dish_name": "Chicken Tikka Masala",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 408.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 137,
+    "prep_time_minutes": 10,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Tikka Masala - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 14,
+    "dish_name": "Mutton Curry",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 198.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 402,
+    "prep_time_minutes": 39,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mutton Curry - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 15,
+    "dish_name": "Rajma Chawal",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 354.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 226,
+    "prep_time_minutes": 23,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Rajma Chawal - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 16,
+    "dish_name": "Kadhi Pakora",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 296.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 488,
+    "prep_time_minutes": 16,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Kadhi Pakora - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 17,
+    "dish_name": "Stuffed Paratha",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "sides",
+    "price": 193.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 192,
+    "prep_time_minutes": 18,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Stuffed Paratha - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 18,
+    "dish_name": "Butter Naan",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "sides",
+    "price": 284.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 559,
+    "prep_time_minutes": 43,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Butter Naan - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 19,
+    "dish_name": "Garlic Naan",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "sides",
+    "price": 211.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 629,
+    "prep_time_minutes": 29,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Garlic Naan - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 20,
+    "dish_name": "Paneer Butter Masala",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 223.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 83,
+    "prep_time_minutes": 24,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Paneer Butter Masala - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 21,
+    "dish_name": "Chicken Korma",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 209.0,
+    "currency": "INR",
+    "rating": 4.8,
+    "calories": 385,
+    "prep_time_minutes": 40,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Korma - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 22,
+    "dish_name": "Keema Matar",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 386.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 632,
+    "prep_time_minutes": 41,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Keema Matar - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 23,
+    "dish_name": "Baingan Bharta",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 312.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 194,
+    "prep_time_minutes": 27,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Baingan Bharta - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 24,
+    "dish_name": "Dum Aloo",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 417.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 160,
+    "prep_time_minutes": 39,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Dum Aloo - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 25,
+    "dish_name": "Mushroom Masala",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 324.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 208,
+    "prep_time_minutes": 38,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mushroom Masala - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 26,
+    "dish_name": "Chicken Malai Tikka",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 416.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 513,
+    "prep_time_minutes": 42,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Malai Tikka - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 27,
+    "dish_name": "Fish Amritsari",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 288.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 462,
+    "prep_time_minutes": 41,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Fish Amritsari - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 28,
+    "dish_name": "Paneer Lababdar",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 241.0,
+    "currency": "INR",
+    "rating": 3.5,
+    "calories": 426,
+    "prep_time_minutes": 43,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Paneer Lababdar - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 29,
+    "dish_name": "Dal Tadka",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 182.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 140,
+    "prep_time_minutes": 10,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Dal Tadka - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 30,
+    "dish_name": "Mixed Veg Curry",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 244.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 577,
+    "prep_time_minutes": 16,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mixed Veg Curry - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 31,
+    "dish_name": "Chicken Seekh Kebab",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 308.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 496,
+    "prep_time_minutes": 14,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Seekh Kebab - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 32,
+    "dish_name": "Mutton Seekh Kebab",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 291.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 135,
+    "prep_time_minutes": 14,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mutton Seekh Kebab - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 33,
+    "dish_name": "Paneer Seekh Kebab",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 272.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 191,
+    "prep_time_minutes": 20,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Paneer Seekh Kebab - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 34,
+    "dish_name": "Chicken Biryani",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 230.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 553,
+    "prep_time_minutes": 12,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Biryani - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 35,
+    "dish_name": "Mutton Biryani",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 411.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 180,
+    "prep_time_minutes": 42,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mutton Biryani - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 36,
+    "dish_name": "Veg Biryani",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 430.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 322,
+    "prep_time_minutes": 39,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Veg Biryani - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 37,
+    "dish_name": "Egg Biryani",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 288.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 140,
+    "prep_time_minutes": 8,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Egg Biryani - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 38,
+    "dish_name": "Hyderabadi Biryani",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 392.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 545,
+    "prep_time_minutes": 43,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Hyderabadi Biryani - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 39,
+    "dish_name": "Lucknowi Biryani",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 260.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 139,
+    "prep_time_minutes": 42,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Lucknowi Biryani - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 40,
+    "dish_name": "Paneer Tikka Masala",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 195.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 568,
+    "prep_time_minutes": 41,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Paneer Tikka Masala - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 41,
+    "dish_name": "Chicken Handi",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 317.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 270,
+    "prep_time_minutes": 12,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Handi - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 42,
+    "dish_name": "Mutton Handi",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 434.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 332,
+    "prep_time_minutes": 10,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mutton Handi - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 43,
+    "dish_name": "Paneer Handi",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 338.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 615,
+    "prep_time_minutes": 24,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Paneer Handi - A delicious north indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 44,
+    "dish_name": "Masala Dosa",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 192.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 351,
+    "prep_time_minutes": 27,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Masala Dosa - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 45,
+    "dish_name": "Idli Sambar",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 293.0,
+    "currency": "INR",
+    "rating": 3.5,
+    "calories": 154,
+    "prep_time_minutes": 44,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Idli Sambar - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 46,
+    "dish_name": "Vada",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 169.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 351,
+    "prep_time_minutes": 30,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Vada - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 47,
+    "dish_name": "Uttapam",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 205.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 241,
+    "prep_time_minutes": 42,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Uttapam - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 48,
+    "dish_name": "Rava Dosa",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 346.0,
+    "currency": "INR",
+    "rating": 3.5,
+    "calories": 621,
+    "prep_time_minutes": 43,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Rava Dosa - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 49,
+    "dish_name": "Pongal",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 144.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 217,
+    "prep_time_minutes": 14,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Pongal - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 50,
+    "dish_name": "Upma",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 183.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 295,
+    "prep_time_minutes": 21,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Upma - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 51,
+    "dish_name": "Pesarattu",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 181.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 580,
+    "prep_time_minutes": 11,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Pesarattu - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 52,
+    "dish_name": "Appam",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 311.0,
+    "currency": "INR",
+    "rating": 3.5,
+    "calories": 125,
+    "prep_time_minutes": 16,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Appam - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 53,
+    "dish_name": "Puttu",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 157.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 532,
+    "prep_time_minutes": 35,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": false,
+    "description": "Puttu - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 54,
+    "dish_name": "Chicken Chettinad",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 137.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 232,
+    "prep_time_minutes": 31,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Chettinad - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 55,
+    "dish_name": "Fish Curry Kerala",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 219.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 122,
+    "prep_time_minutes": 10,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Fish Curry Kerala - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 56,
+    "dish_name": "Prawn Masala",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 177.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 185,
+    "prep_time_minutes": 43,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Prawn Masala - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 57,
+    "dish_name": "Egg Dosa",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 292.0,
+    "currency": "INR",
+    "rating": 4.8,
+    "calories": 322,
+    "prep_time_minutes": 19,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": false,
+    "description": "Egg Dosa - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 58,
+    "dish_name": "Onion Dosa",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 289.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 420,
+    "prep_time_minutes": 34,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Onion Dosa - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 59,
+    "dish_name": "Paper Dosa",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 306.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 353,
+    "prep_time_minutes": 14,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Paper Dosa - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 60,
+    "dish_name": "Set Dosa",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 317.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 307,
+    "prep_time_minutes": 37,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Set Dosa - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 61,
+    "dish_name": "Mysore Masala Dosa",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 303.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 313,
+    "prep_time_minutes": 20,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mysore Masala Dosa - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 62,
+    "dish_name": "Paneer Dosa",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 319.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 365,
+    "prep_time_minutes": 40,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Paneer Dosa - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 63,
+    "dish_name": "Cheese Dosa",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 314.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 419,
+    "prep_time_minutes": 15,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Cheese Dosa - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 64,
+    "dish_name": "Idiyappam",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 341.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 351,
+    "prep_time_minutes": 35,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Idiyappam - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 65,
+    "dish_name": "Lemon Rice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "sides",
+    "price": 192.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 603,
+    "prep_time_minutes": 44,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Lemon Rice - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 66,
+    "dish_name": "Curd Rice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "sides",
+    "price": 283.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 81,
+    "prep_time_minutes": 42,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Curd Rice - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 67,
+    "dish_name": "Tamarind Rice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "sides",
+    "price": 291.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 281,
+    "prep_time_minutes": 12,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Tamarind Rice - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 68,
+    "dish_name": "Tomato Rice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "sides",
+    "price": 263.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 207,
+    "prep_time_minutes": 27,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Tomato Rice - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 69,
+    "dish_name": "Coconut Rice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "sides",
+    "price": 214.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 492,
+    "prep_time_minutes": 43,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Coconut Rice - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 70,
+    "dish_name": "Bisibele Bath",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 273.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 468,
+    "prep_time_minutes": 19,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Bisibele Bath - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 71,
+    "dish_name": "Rasam",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 213.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 80,
+    "prep_time_minutes": 21,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Rasam - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 72,
+    "dish_name": "Sambar Rice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "sides",
+    "price": 260.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 409,
+    "prep_time_minutes": 36,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Sambar Rice - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 73,
+    "dish_name": "Avial",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 229.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 253,
+    "prep_time_minutes": 26,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Avial - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 74,
+    "dish_name": "Kootu Curry",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 262.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 175,
+    "prep_time_minutes": 23,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Kootu Curry - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 75,
+    "dish_name": "Chicken Pepper Fry",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 306.0,
+    "currency": "INR",
+    "rating": 3.5,
+    "calories": 230,
+    "prep_time_minutes": 23,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Pepper Fry - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 76,
+    "dish_name": "Fish Fry Kerala",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 297.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 546,
+    "prep_time_minutes": 44,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Fish Fry Kerala - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 77,
+    "dish_name": "Prawn Roast",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "South Indian",
+    "category": "main course",
+    "price": 208.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 489,
+    "prep_time_minutes": 8,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Prawn Roast - A delicious south indian dish from The Royal Kitchen."
+  },
+  {
+    "id": 78,
+    "dish_name": "Veg Manchurian",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 200.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 610,
+    "prep_time_minutes": 43,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Veg Manchurian - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 79,
+    "dish_name": "Chicken Manchurian",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 178.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 216,
+    "prep_time_minutes": 41,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Manchurian - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 80,
+    "dish_name": "Hakka Noodles",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 355.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 596,
+    "prep_time_minutes": 43,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Hakka Noodles - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 81,
+    "dish_name": "Fried Rice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "sides",
+    "price": 321.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 566,
+    "prep_time_minutes": 23,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Fried Rice - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 82,
+    "dish_name": "Spring Rolls",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 270.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 324,
+    "prep_time_minutes": 12,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Spring Rolls - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 83,
+    "dish_name": "Sweet Corn Soup",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "starter",
+    "price": 227.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 633,
+    "prep_time_minutes": 17,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Sweet Corn Soup - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 84,
+    "dish_name": "Hot and Sour Soup",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "starter",
+    "price": 185.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 299,
+    "prep_time_minutes": 34,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Hot and Sour Soup - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 85,
+    "dish_name": "Chilli Chicken",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 246.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 291,
+    "prep_time_minutes": 32,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chilli Chicken - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 86,
+    "dish_name": "Chilli Paneer",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 326.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 469,
+    "prep_time_minutes": 30,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chilli Paneer - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 87,
+    "dish_name": "Schezwan Noodles",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 346.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 509,
+    "prep_time_minutes": 42,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Schezwan Noodles - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 88,
+    "dish_name": "Dragon Chicken",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 213.0,
+    "currency": "INR",
+    "rating": 3.5,
+    "calories": 577,
+    "prep_time_minutes": 29,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Dragon Chicken - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 89,
+    "dish_name": "Honey Chilli Potato",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 343.0,
+    "currency": "INR",
+    "rating": 5.0,
+    "calories": 210,
+    "prep_time_minutes": 42,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Honey Chilli Potato - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 90,
+    "dish_name": "Veg Manchow Soup",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "starter",
+    "price": 286.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 107,
+    "prep_time_minutes": 35,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Veg Manchow Soup - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 91,
+    "dish_name": "Chicken Manchow Soup",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "starter",
+    "price": 192.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 346,
+    "prep_time_minutes": 21,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Manchow Soup - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 92,
+    "dish_name": "Crispy Corn",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 325.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 468,
+    "prep_time_minutes": 34,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Crispy Corn - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 93,
+    "dish_name": "Schezwan Fried Rice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "sides",
+    "price": 258.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 632,
+    "prep_time_minutes": 30,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Schezwan Fried Rice - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 94,
+    "dish_name": "Veg Fried Rice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "sides",
+    "price": 330.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 121,
+    "prep_time_minutes": 23,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Veg Fried Rice - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 95,
+    "dish_name": "Chicken Fried Rice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "sides",
+    "price": 293.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 324,
+    "prep_time_minutes": 15,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Fried Rice - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 96,
+    "dish_name": "Egg Fried Rice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "sides",
+    "price": 209.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 457,
+    "prep_time_minutes": 15,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Egg Fried Rice - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 97,
+    "dish_name": "Mushroom Fried Rice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "sides",
+    "price": 175.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 106,
+    "prep_time_minutes": 44,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mushroom Fried Rice - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 98,
+    "dish_name": "Paneer Chilli Dry",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 314.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 157,
+    "prep_time_minutes": 23,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Paneer Chilli Dry - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 99,
+    "dish_name": "Chicken Chilli Dry",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 219.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 203,
+    "prep_time_minutes": 44,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Chilli Dry - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 100,
+    "dish_name": "Gobi Manchurian",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 249.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 459,
+    "prep_time_minutes": 29,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Gobi Manchurian - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 101,
+    "dish_name": "Baby Corn Manchurian",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 339.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 188,
+    "prep_time_minutes": 31,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Baby Corn Manchurian - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 102,
+    "dish_name": "Dragon Paneer",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 250.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 614,
+    "prep_time_minutes": 25,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Dragon Paneer - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 103,
+    "dish_name": "Chicken Lollipop",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 340.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 354,
+    "prep_time_minutes": 23,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Lollipop - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 104,
+    "dish_name": "Fish Fingers Chinese",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 254.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 555,
+    "prep_time_minutes": 32,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": false,
+    "description": "Fish Fingers Chinese - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 105,
+    "dish_name": "Prawn Crackers",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 346.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 266,
+    "prep_time_minutes": 30,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Prawn Crackers - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 106,
+    "dish_name": "Dim Sum Veg",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 352.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 362,
+    "prep_time_minutes": 41,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Dim Sum Veg - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 107,
+    "dish_name": "Dim Sum Chicken",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 316.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 580,
+    "prep_time_minutes": 23,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Dim Sum Chicken - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 108,
+    "dish_name": "Wonton Soup",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "starter",
+    "price": 263.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 97,
+    "prep_time_minutes": 22,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Wonton Soup - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 109,
+    "dish_name": "Szechuan Chicken",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 220.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 457,
+    "prep_time_minutes": 41,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Szechuan Chicken - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 110,
+    "dish_name": "Kung Pao Chicken",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Chinese",
+    "category": "main course",
+    "price": 322.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 418,
+    "prep_time_minutes": 37,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Kung Pao Chicken - A delicious chinese dish from The Royal Kitchen."
+  },
+  {
+    "id": 111,
+    "dish_name": "Margherita Pizza",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 269.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 277,
+    "prep_time_minutes": 42,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Margherita Pizza - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 112,
+    "dish_name": "Pepperoni Pizza",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 422.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 363,
+    "prep_time_minutes": 41,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Pepperoni Pizza - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 113,
+    "dish_name": "Pasta Alfredo",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 450.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 383,
+    "prep_time_minutes": 19,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": false,
+    "description": "Pasta Alfredo - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 114,
+    "dish_name": "Penne Arrabbiata",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 360.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 360,
+    "prep_time_minutes": 11,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Penne Arrabbiata - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 115,
+    "dish_name": "Garlic Bread",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "sides",
+    "price": 238.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 582,
+    "prep_time_minutes": 8,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Garlic Bread - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 116,
+    "dish_name": "Bruschetta",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "starter",
+    "price": 332.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 268,
+    "prep_time_minutes": 24,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Bruschetta - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 117,
+    "dish_name": "Lasagna",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 220.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 583,
+    "prep_time_minutes": 11,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Lasagna - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 118,
+    "dish_name": "Risotto",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 369.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 391,
+    "prep_time_minutes": 23,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Risotto - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 119,
+    "dish_name": "Spaghetti Bolognese",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 325.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 311,
+    "prep_time_minutes": 32,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Spaghetti Bolognese - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 120,
+    "dish_name": "Chicken Parmesan",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 289.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 519,
+    "prep_time_minutes": 11,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Parmesan - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 121,
+    "dish_name": "Tiramisu",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 262.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 296,
+    "prep_time_minutes": 13,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Tiramisu - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 122,
+    "dish_name": "Mushroom Risotto",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 366.0,
+    "currency": "INR",
+    "rating": 3.5,
+    "calories": 240,
+    "prep_time_minutes": 36,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mushroom Risotto - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 123,
+    "dish_name": "Four Cheese Pizza",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 269.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 369,
+    "prep_time_minutes": 37,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Four Cheese Pizza - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 124,
+    "dish_name": "BBQ Chicken Pizza",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 477.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 282,
+    "prep_time_minutes": 42,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "BBQ Chicken Pizza - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 125,
+    "dish_name": "Veggie Supreme Pizza",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 473.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 225,
+    "prep_time_minutes": 18,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Veggie Supreme Pizza - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 126,
+    "dish_name": "Paneer Tikka Pizza",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 447.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 375,
+    "prep_time_minutes": 37,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Paneer Tikka Pizza - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 127,
+    "dish_name": "Farmhouse Pizza",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 483.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 592,
+    "prep_time_minutes": 36,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Farmhouse Pizza - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 128,
+    "dish_name": "Pasta Carbonara",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 467.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 410,
+    "prep_time_minutes": 9,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Pasta Carbonara - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 129,
+    "dish_name": "Pasta Pesto",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 402.0,
+    "currency": "INR",
+    "rating": 5.0,
+    "calories": 101,
+    "prep_time_minutes": 25,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Pasta Pesto - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 130,
+    "dish_name": "Ravioli",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 253.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 611,
+    "prep_time_minutes": 25,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Ravioli - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 131,
+    "dish_name": "Calzone",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "main course",
+    "price": 331.0,
+    "currency": "INR",
+    "rating": 5.0,
+    "calories": 583,
+    "prep_time_minutes": 38,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Calzone - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 132,
+    "dish_name": "Focaccia Bread",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "sides",
+    "price": 296.0,
+    "currency": "INR",
+    "rating": 4.8,
+    "calories": 187,
+    "prep_time_minutes": 29,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Focaccia Bread - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 133,
+    "dish_name": "Caesar Salad Italian",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "starter",
+    "price": 286.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 490,
+    "prep_time_minutes": 43,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Caesar Salad Italian - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 134,
+    "dish_name": "Minestrone Soup",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "starter",
+    "price": 294.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 411,
+    "prep_time_minutes": 33,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Minestrone Soup - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 135,
+    "dish_name": "Tomato Basil Soup Italian",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Italian",
+    "category": "starter",
+    "price": 363.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 503,
+    "prep_time_minutes": 41,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Tomato Basil Soup Italian - A delicious italian dish from The Royal Kitchen."
+  },
+  {
+    "id": 136,
+    "dish_name": "Grilled Chicken Steak",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 330.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 532,
+    "prep_time_minutes": 21,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Grilled Chicken Steak - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 137,
+    "dish_name": "Fish and Chips",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 458.0,
+    "currency": "INR",
+    "rating": 4.8,
+    "calories": 528,
+    "prep_time_minutes": 39,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": false,
+    "description": "Fish and Chips - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 138,
+    "dish_name": "Mushroom Soup",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "starter",
+    "price": 369.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 325,
+    "prep_time_minutes": 27,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mushroom Soup - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 139,
+    "dish_name": "Caesar Salad",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "starter",
+    "price": 208.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 196,
+    "prep_time_minutes": 15,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Caesar Salad - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 140,
+    "dish_name": "Greek Salad",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "starter",
+    "price": 395.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 601,
+    "prep_time_minutes": 34,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Greek Salad - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 141,
+    "dish_name": "Chicken Wrap",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 253.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 644,
+    "prep_time_minutes": 20,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Wrap - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 142,
+    "dish_name": "Paneer Wrap",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 263.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 504,
+    "prep_time_minutes": 40,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Paneer Wrap - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 143,
+    "dish_name": "Club Sandwich",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 265.0,
+    "currency": "INR",
+    "rating": 4.8,
+    "calories": 385,
+    "prep_time_minutes": 45,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Club Sandwich - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 144,
+    "dish_name": "Grilled Sandwich",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 314.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 575,
+    "prep_time_minutes": 43,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Grilled Sandwich - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 145,
+    "dish_name": "Veg Burger",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 277.0,
+    "currency": "INR",
+    "rating": 5.0,
+    "calories": 273,
+    "prep_time_minutes": 23,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Veg Burger - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 146,
+    "dish_name": "Chicken Burger",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 413.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 124,
+    "prep_time_minutes": 38,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Burger - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 147,
+    "dish_name": "French Fries",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "sides",
+    "price": 379.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 235,
+    "prep_time_minutes": 10,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "French Fries - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 148,
+    "dish_name": "Mashed Potatoes",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 357.0,
+    "currency": "INR",
+    "rating": 4.8,
+    "calories": 182,
+    "prep_time_minutes": 36,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mashed Potatoes - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 149,
+    "dish_name": "Grilled Fish",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 317.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 227,
+    "prep_time_minutes": 17,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Grilled Fish - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 150,
+    "dish_name": "Baked Pasta",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 471.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 426,
+    "prep_time_minutes": 33,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Baked Pasta - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 151,
+    "dish_name": "Shepherd Pie",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 436.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 626,
+    "prep_time_minutes": 28,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Shepherd Pie - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 152,
+    "dish_name": "Chicken Pot Pie",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 191.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 150,
+    "prep_time_minutes": 26,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Pot Pie - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 153,
+    "dish_name": "Mac and Cheese",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 310.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 180,
+    "prep_time_minutes": 14,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mac and Cheese - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 154,
+    "dish_name": "Grilled Vegetables",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 270.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 109,
+    "prep_time_minutes": 11,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Grilled Vegetables - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 155,
+    "dish_name": "Stuffed Mushrooms",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 309.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 330,
+    "prep_time_minutes": 44,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Stuffed Mushrooms - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 156,
+    "dish_name": "Onion Rings",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 204.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 471,
+    "prep_time_minutes": 23,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Onion Rings - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 157,
+    "dish_name": "Potato Wedges",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "sides",
+    "price": 223.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 552,
+    "prep_time_minutes": 37,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Potato Wedges - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 158,
+    "dish_name": "Chicken Wings BBQ",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 450.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 556,
+    "prep_time_minutes": 42,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Wings BBQ - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 159,
+    "dish_name": "Fish Tacos",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 464.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 386,
+    "prep_time_minutes": 35,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Fish Tacos - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 160,
+    "dish_name": "Grilled Lamb Chops",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 271.0,
+    "currency": "INR",
+    "rating": 4.8,
+    "calories": 473,
+    "prep_time_minutes": 14,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Grilled Lamb Chops - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 161,
+    "dish_name": "Roasted Chicken",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 288.0,
+    "currency": "INR",
+    "rating": 5.0,
+    "calories": 382,
+    "prep_time_minutes": 26,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Roasted Chicken - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 162,
+    "dish_name": "Vegetable Quiche",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Continental",
+    "category": "main course",
+    "price": 377.0,
+    "currency": "INR",
+    "rating": 3.5,
+    "calories": 361,
+    "prep_time_minutes": 11,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Vegetable Quiche - A delicious continental dish from The Royal Kitchen."
+  },
+  {
+    "id": 163,
+    "dish_name": "Chicken Mughlai",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 491.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 315,
+    "prep_time_minutes": 30,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Mughlai - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 164,
+    "dish_name": "Mutton Mughlai",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 406.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 220,
+    "prep_time_minutes": 10,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mutton Mughlai - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 165,
+    "dish_name": "Mughlai Paratha",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "sides",
+    "price": 230.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 453,
+    "prep_time_minutes": 13,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mughlai Paratha - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 166,
+    "dish_name": "Sheermal",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 345.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 285,
+    "prep_time_minutes": 42,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Sheermal - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 167,
+    "dish_name": "Chicken Changezi",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 494.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 248,
+    "prep_time_minutes": 38,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Changezi - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 168,
+    "dish_name": "Mutton Nihari",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 322.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 197,
+    "prep_time_minutes": 12,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mutton Nihari - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 169,
+    "dish_name": "Chicken Rezala",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 288.0,
+    "currency": "INR",
+    "rating": 5.0,
+    "calories": 486,
+    "prep_time_minutes": 43,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Rezala - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 170,
+    "dish_name": "Mutton Rezala",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 338.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 350,
+    "prep_time_minutes": 37,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mutton Rezala - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 171,
+    "dish_name": "Galawati Kebab",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 422.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 470,
+    "prep_time_minutes": 31,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Galawati Kebab - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 172,
+    "dish_name": "Kakori Kebab",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 361.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 415,
+    "prep_time_minutes": 22,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Kakori Kebab - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 173,
+    "dish_name": "Shammi Kebab",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 467.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 389,
+    "prep_time_minutes": 15,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": false,
+    "description": "Shammi Kebab - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 174,
+    "dish_name": "Chapli Kebab",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 231.0,
+    "currency": "INR",
+    "rating": 3.7,
+    "calories": 584,
+    "prep_time_minutes": 23,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chapli Kebab - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 175,
+    "dish_name": "Mughlai Egg Curry",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 356.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 633,
+    "prep_time_minutes": 17,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mughlai Egg Curry - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 176,
+    "dish_name": "Badami Chicken",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 470.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 497,
+    "prep_time_minutes": 25,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Badami Chicken - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 177,
+    "dish_name": "Zafrani Pulao",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 285.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 535,
+    "prep_time_minutes": 31,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Zafrani Pulao - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 178,
+    "dish_name": "Mughlai Biryani",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 330.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 447,
+    "prep_time_minutes": 25,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mughlai Biryani - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 179,
+    "dish_name": "Peshawari Naan",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "sides",
+    "price": 505.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 545,
+    "prep_time_minutes": 21,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Peshawari Naan - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 180,
+    "dish_name": "Roomali Roti",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "sides",
+    "price": 511.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 131,
+    "prep_time_minutes": 23,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Roomali Roti - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 181,
+    "dish_name": "Mughlai Dal",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 282.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 647,
+    "prep_time_minutes": 21,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mughlai Dal - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 182,
+    "dish_name": "Nawabi Paneer",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 264.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 82,
+    "prep_time_minutes": 17,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Nawabi Paneer - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 183,
+    "dish_name": "Shahi Tukda",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Mughlai",
+    "category": "main course",
+    "price": 460.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 192,
+    "prep_time_minutes": 9,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": false,
+    "description": "Shahi Tukda - A delicious mughlai dish from The Royal Kitchen."
+  },
+  {
+    "id": 184,
+    "dish_name": "Pani Puri",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 171.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 323,
+    "prep_time_minutes": 9,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Pani Puri - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 185,
+    "dish_name": "Bhel Puri",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 78.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 511,
+    "prep_time_minutes": 12,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Bhel Puri - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 186,
+    "dish_name": "Sev Puri",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 111.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 191,
+    "prep_time_minutes": 22,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Sev Puri - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 187,
+    "dish_name": "Aloo Tikki",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 187.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 613,
+    "prep_time_minutes": 9,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Aloo Tikki - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 188,
+    "dish_name": "Samosa",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 179.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 516,
+    "prep_time_minutes": 39,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Samosa - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 189,
+    "dish_name": "Kachori",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 71.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 231,
+    "prep_time_minutes": 25,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Kachori - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 190,
+    "dish_name": "Pav Bhaji",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 144.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 381,
+    "prep_time_minutes": 35,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Pav Bhaji - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 191,
+    "dish_name": "Vada Pav",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 76.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 644,
+    "prep_time_minutes": 21,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Vada Pav - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 192,
+    "dish_name": "Dabeli",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 92.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 427,
+    "prep_time_minutes": 33,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Dabeli - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 193,
+    "dish_name": "Dahi Puri",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 104.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 400,
+    "prep_time_minutes": 31,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Dahi Puri - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 194,
+    "dish_name": "Ragda Pattice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 126.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 173,
+    "prep_time_minutes": 13,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Ragda Pattice - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 195,
+    "dish_name": "Misal Pav",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 163.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 213,
+    "prep_time_minutes": 45,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Misal Pav - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 196,
+    "dish_name": "Frankie Roll Veg",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 118.0,
+    "currency": "INR",
+    "rating": 4.8,
+    "calories": 513,
+    "prep_time_minutes": 11,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Frankie Roll Veg - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 197,
+    "dish_name": "Frankie Roll Chicken",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 109.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 599,
+    "prep_time_minutes": 38,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Frankie Roll Chicken - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 198,
+    "dish_name": "Egg Roll",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 109.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 649,
+    "prep_time_minutes": 25,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Egg Roll - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 199,
+    "dish_name": "Momos Veg",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 178.0,
+    "currency": "INR",
+    "rating": 3.5,
+    "calories": 650,
+    "prep_time_minutes": 25,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Momos Veg - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 200,
+    "dish_name": "Momos Chicken",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 158.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 396,
+    "prep_time_minutes": 30,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Momos Chicken - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 201,
+    "dish_name": "Momos Paneer",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 80.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 490,
+    "prep_time_minutes": 9,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Momos Paneer - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 202,
+    "dish_name": "Chaat Papdi",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 90.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 509,
+    "prep_time_minutes": 18,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chaat Papdi - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 203,
+    "dish_name": "Aloo Chaat",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 105.0,
+    "currency": "INR",
+    "rating": 4.8,
+    "calories": 166,
+    "prep_time_minutes": 17,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Aloo Chaat - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 204,
+    "dish_name": "Fruit Chaat",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 67.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 163,
+    "prep_time_minutes": 35,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Fruit Chaat - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 205,
+    "dish_name": "Corn Cheese Balls",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 118.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 300,
+    "prep_time_minutes": 15,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Corn Cheese Balls - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 206,
+    "dish_name": "Bread Pakora",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 100.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 578,
+    "prep_time_minutes": 27,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Bread Pakora - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 207,
+    "dish_name": "Onion Pakora",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 198.0,
+    "currency": "INR",
+    "rating": 3.5,
+    "calories": 136,
+    "prep_time_minutes": 27,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Onion Pakora - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 208,
+    "dish_name": "Paneer Pakora",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 167.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 376,
+    "prep_time_minutes": 8,
+    "spice_level": "extra spicy",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Paneer Pakora - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 209,
+    "dish_name": "Chicken Pakora",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Street Food",
+    "category": "snack",
+    "price": 85.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 469,
+    "prep_time_minutes": 22,
+    "spice_level": "spicy",
+    "dietary_tags": [
+      "non-vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chicken Pakora - A delicious street food dish from The Royal Kitchen."
+  },
+  {
+    "id": 210,
+    "dish_name": "Gulab Jamun",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 270.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 123,
+    "prep_time_minutes": 37,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Gulab Jamun - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 211,
+    "dish_name": "Rasgulla",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 207.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 494,
+    "prep_time_minutes": 34,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Rasgulla - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 212,
+    "dish_name": "Jalebi",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 85.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 412,
+    "prep_time_minutes": 37,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Jalebi - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 213,
+    "dish_name": "Kheer",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 266.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 329,
+    "prep_time_minutes": 33,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Kheer - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 214,
+    "dish_name": "Rabri",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 148.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 427,
+    "prep_time_minutes": 18,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Rabri - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 215,
+    "dish_name": "Kulfi",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 105.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 602,
+    "prep_time_minutes": 30,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Kulfi - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 216,
+    "dish_name": "Falooda",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 260.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 231,
+    "prep_time_minutes": 17,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Falooda - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 217,
+    "dish_name": "Gajar Ka Halwa",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 213.0,
+    "currency": "INR",
+    "rating": 3.8,
+    "calories": 157,
+    "prep_time_minutes": 39,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Gajar Ka Halwa - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 218,
+    "dish_name": "Moong Dal Halwa",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 247.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 539,
+    "prep_time_minutes": 44,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Moong Dal Halwa - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 219,
+    "dish_name": "Rasmalai",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 218.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 234,
+    "prep_time_minutes": 38,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Rasmalai - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 220,
+    "dish_name": "Sandesh",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 255.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 137,
+    "prep_time_minutes": 12,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Sandesh - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 221,
+    "dish_name": "Mysore Pak",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 88.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 457,
+    "prep_time_minutes": 12,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mysore Pak - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 222,
+    "dish_name": "Peda",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 192.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 553,
+    "prep_time_minutes": 10,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Peda - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 223,
+    "dish_name": "Chocolate Brownie",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 206.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 272,
+    "prep_time_minutes": 38,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chocolate Brownie - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 224,
+    "dish_name": "Cheesecake",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 179.0,
+    "currency": "INR",
+    "rating": 5.0,
+    "calories": 431,
+    "prep_time_minutes": 13,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": false,
+    "description": "Cheesecake - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 225,
+    "dish_name": "Panna Cotta",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 236.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 529,
+    "prep_time_minutes": 18,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Panna Cotta - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 226,
+    "dish_name": "Ice Cream Sundae",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 142.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 498,
+    "prep_time_minutes": 11,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Ice Cream Sundae - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 227,
+    "dish_name": "Mango Mousse",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 101.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 475,
+    "prep_time_minutes": 17,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mango Mousse - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 228,
+    "dish_name": "Chocolate Lava Cake",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 226.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 438,
+    "prep_time_minutes": 33,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Chocolate Lava Cake - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 229,
+    "dish_name": "Apple Pie",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 286.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 397,
+    "prep_time_minutes": 29,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Apple Pie - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 230,
+    "dish_name": "Banana Split",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 262.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 619,
+    "prep_time_minutes": 35,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": false,
+    "description": "Banana Split - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 231,
+    "dish_name": "Fruit Trifle",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 148.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 299,
+    "prep_time_minutes": 39,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Fruit Trifle - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 232,
+    "dish_name": "Shahi Tukda Dessert",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 110.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 159,
+    "prep_time_minutes": 14,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Shahi Tukda Dessert - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 233,
+    "dish_name": "Malpua",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 273.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 214,
+    "prep_time_minutes": 17,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Malpua - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 234,
+    "dish_name": "Imarti",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 232.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 249,
+    "prep_time_minutes": 10,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Imarti - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 235,
+    "dish_name": "Coconut Ladoo",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 238.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 534,
+    "prep_time_minutes": 36,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Coconut Ladoo - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 236,
+    "dish_name": "Besan Ladoo",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 148.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 560,
+    "prep_time_minutes": 20,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Besan Ladoo - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 237,
+    "dish_name": "Kaju Katli",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 205.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 531,
+    "prep_time_minutes": 26,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Kaju Katli - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 238,
+    "dish_name": "Soan Papdi",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 172.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 245,
+    "prep_time_minutes": 16,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Soan Papdi - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 239,
+    "dish_name": "Barfi",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Desserts",
+    "category": "dessert",
+    "price": 186.0,
+    "currency": "INR",
+    "rating": 4.3,
+    "calories": 460,
+    "prep_time_minutes": 14,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Barfi - A delicious desserts dish from The Royal Kitchen."
+  },
+  {
+    "id": 240,
+    "dish_name": "Masala Chai",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 180.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 359,
+    "prep_time_minutes": 40,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Masala Chai - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 241,
+    "dish_name": "Filter Coffee",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 66.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 307,
+    "prep_time_minutes": 30,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Filter Coffee - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 242,
+    "dish_name": "Cold Coffee",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 117.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 462,
+    "prep_time_minutes": 13,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Cold Coffee - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 243,
+    "dish_name": "Mango Lassi",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 104.0,
+    "currency": "INR",
+    "rating": 4.8,
+    "calories": 181,
+    "prep_time_minutes": 29,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mango Lassi - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 244,
+    "dish_name": "Sweet Lassi",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 99.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 563,
+    "prep_time_minutes": 16,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Sweet Lassi - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 245,
+    "dish_name": "Salted Lassi",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 51.0,
+    "currency": "INR",
+    "rating": 3.5,
+    "calories": 161,
+    "prep_time_minutes": 21,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Salted Lassi - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 246,
+    "dish_name": "Rose Sharbat",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 174.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 620,
+    "prep_time_minutes": 26,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Rose Sharbat - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 247,
+    "dish_name": "Jaljeera",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 58.0,
+    "currency": "INR",
+    "rating": 4.5,
+    "calories": 509,
+    "prep_time_minutes": 37,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Jaljeera - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 248,
+    "dish_name": "Nimbu Pani",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 204.0,
+    "currency": "INR",
+    "rating": 3.5,
+    "calories": 628,
+    "prep_time_minutes": 40,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Nimbu Pani - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 249,
+    "dish_name": "Buttermilk",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 100.0,
+    "currency": "INR",
+    "rating": 4.4,
+    "calories": 81,
+    "prep_time_minutes": 23,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Buttermilk - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 250,
+    "dish_name": "Thandai",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 164.0,
+    "currency": "INR",
+    "rating": 5.0,
+    "calories": 616,
+    "prep_time_minutes": 12,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Thandai - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 251,
+    "dish_name": "Badam Milk",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 130.0,
+    "currency": "INR",
+    "rating": 5.0,
+    "calories": 476,
+    "prep_time_minutes": 24,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Badam Milk - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 252,
+    "dish_name": "Fresh Orange Juice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 61.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 326,
+    "prep_time_minutes": 14,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Fresh Orange Juice - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 253,
+    "dish_name": "Watermelon Juice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 110.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 426,
+    "prep_time_minutes": 19,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Watermelon Juice - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 254,
+    "dish_name": "Pineapple Juice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 131.0,
+    "currency": "INR",
+    "rating": 4.7,
+    "calories": 266,
+    "prep_time_minutes": 12,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": false,
+    "description": "Pineapple Juice - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 255,
+    "dish_name": "Mixed Fruit Juice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 84.0,
+    "currency": "INR",
+    "rating": 4.8,
+    "calories": 284,
+    "prep_time_minutes": 28,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mixed Fruit Juice - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 256,
+    "dish_name": "Sugarcane Juice",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 218.0,
+    "currency": "INR",
+    "rating": 4.2,
+    "calories": 636,
+    "prep_time_minutes": 10,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Sugarcane Juice - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 257,
+    "dish_name": "Coconut Water",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 197.0,
+    "currency": "INR",
+    "rating": 4.8,
+    "calories": 128,
+    "prep_time_minutes": 29,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Coconut Water - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 258,
+    "dish_name": "Iced Tea",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 113.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 489,
+    "prep_time_minutes": 32,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Iced Tea - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 259,
+    "dish_name": "Green Tea",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 134.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 589,
+    "prep_time_minutes": 41,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Green Tea - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 260,
+    "dish_name": "Lemon Ginger Tea",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 174.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 160,
+    "prep_time_minutes": 19,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Lemon Ginger Tea - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 261,
+    "dish_name": "Hot Chocolate",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 64.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 382,
+    "prep_time_minutes": 35,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Hot Chocolate - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 262,
+    "dish_name": "Milkshake Vanilla",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 110.0,
+    "currency": "INR",
+    "rating": 4.6,
+    "calories": 123,
+    "prep_time_minutes": 30,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Milkshake Vanilla - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 263,
+    "dish_name": "Milkshake Chocolate",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 217.0,
+    "currency": "INR",
+    "rating": 3.6,
+    "calories": 138,
+    "prep_time_minutes": 33,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Milkshake Chocolate - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 264,
+    "dish_name": "Milkshake Strawberry",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 177.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 243,
+    "prep_time_minutes": 17,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": false,
+    "description": "Milkshake Strawberry - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 265,
+    "dish_name": "Oreo Shake",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 61.0,
+    "currency": "INR",
+    "rating": 4.0,
+    "calories": 455,
+    "prep_time_minutes": 44,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Oreo Shake - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 266,
+    "dish_name": "Mojito Virgin",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 165.0,
+    "currency": "INR",
+    "rating": 4.1,
+    "calories": 459,
+    "prep_time_minutes": 12,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Mojito Virgin - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 267,
+    "dish_name": "Blue Lagoon",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 118.0,
+    "currency": "INR",
+    "rating": 3.9,
+    "calories": 365,
+    "prep_time_minutes": 15,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Blue Lagoon - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 268,
+    "dish_name": "Fruit Punch",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 135.0,
+    "currency": "INR",
+    "rating": 4.9,
+    "calories": 476,
+    "prep_time_minutes": 15,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Fruit Punch - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "id": 269,
+    "dish_name": "Sparkling Lemonade",
+    "restaurant": "The Royal Kitchen",
+    "cuisine": "Beverages",
+    "category": "beverage",
+    "price": 170.0,
+    "currency": "INR",
+    "rating": 5.0,
+    "calories": 299,
+    "prep_time_minutes": 26,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "available": true,
+    "description": "Sparkling Lemonade - A delicious beverages dish from The Royal Kitchen."
+  },
+  {
+    "dish_name": "Steamed Rice",
+    "cuisine": "North Indian",
+    "category": "sides",
+    "price": 80,
+    "calories": 200,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "description": "Fluffy steamed basmati rice - perfect with any curry.",
+    "id": 270,
+    "restaurant": "The Royal Kitchen",
+    "currency": "INR",
+    "rating": 4.3,
+    "prep_time_minutes": 17,
+    "available": true
+  },
+  {
+    "dish_name": "Mixed Vegetable Curry",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 150,
+    "calories": 220,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "low-calorie"
+    ],
+    "allergens": [
+      "none"
+    ],
+    "description": "Seasonal mixed vegetables in rich spiced gravy.",
+    "id": 271,
+    "restaurant": "The Royal Kitchen",
+    "currency": "INR",
+    "rating": 4.6,
+    "prep_time_minutes": 29,
+    "available": true
+  },
+  {
+    "dish_name": "Butter Roti",
+    "cuisine": "North Indian",
+    "category": "sides",
+    "price": 40,
+    "calories": 120,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "description": "Soft whole wheat roti brushed with butter.",
+    "id": 272,
+    "restaurant": "The Royal Kitchen",
+    "currency": "INR",
+    "rating": 5.0,
+    "prep_time_minutes": 25,
+    "available": true
+  },
+  {
+    "dish_name": "Fresh Raita",
+    "cuisine": "North Indian",
+    "category": "sides",
+    "price": 60,
+    "calories": 90,
+    "spice_level": "mild",
+    "dietary_tags": [
+      "vegetarian",
+      "low-calorie"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "description": "Cool yogurt with cucumber, onion and fresh herbs.",
+    "id": 273,
+    "restaurant": "The Royal Kitchen",
+    "currency": "INR",
+    "rating": 4.7,
+    "prep_time_minutes": 17,
+    "available": true
+  },
+  {
+    "dish_name": "Special Thali",
+    "cuisine": "North Indian",
+    "category": "main course",
+    "price": 299,
+    "calories": 850,
+    "spice_level": "medium",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "description": "Complete meal combo: Steamed Rice, Mixed Vegetable Curry, Dal Tadka, Butter Roti, Gulab Jamun, Fresh Raita. A perfect wholesome meal at The Royal Kitchen.",
+    "id": 274,
+    "restaurant": "The Royal Kitchen",
+    "currency": "INR",
+    "rating": 4.6,
+    "prep_time_minutes": 24,
+    "available": true
+  }
+]
